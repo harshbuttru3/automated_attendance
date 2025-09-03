@@ -1,0 +1,344 @@
+2025-09-04 02:34:38,657 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 02:34:38,657 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:34:38,657 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 02:34:38,657 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 02:34:38,657 - INFO - 🧪 Running in test mode...
+2025-09-04 02:34:38,657 - INFO - 🧪 Testing camera connection...
+2025-09-04 02:34:38,657 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:34:38,844 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:34:38,845 - INFO - ✅ Camera test successful! Test image saved as: camera_test_20250904_023438.jpg
+2025-09-04 02:34:38,845 - INFO - 📊 Image size: 56074 bytes
+2025-09-04 02:34:38,845 - INFO - 🎉 Camera test completed successfully!
+2025-09-04 02:35:11,030 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 02:35:11,031 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:11,031 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 02:35:11,032 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 02:35:11,032 - INFO - 🚀 Starting automated attendance monitoring...
+2025-09-04 02:35:11,032 - INFO - 📷 Camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:11,032 - INFO - 🔗 API URL: http://localhost:5000
+2025-09-04 02:35:11,033 - INFO - ⏱️ Detection interval: 5000ms
+2025-09-04 02:35:11,033 - INFO - 📸 Capturing frame 1
+2025-09-04 02:35:11,033 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:11,394 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:11,482 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:16,482 - INFO - 📸 Capturing frame 2
+2025-09-04 02:35:16,483 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:16,557 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:16,580 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:21,582 - INFO - 📸 Capturing frame 3
+2025-09-04 02:35:21,582 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:21,897 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:21,909 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:26,910 - INFO - 📸 Capturing frame 4
+2025-09-04 02:35:26,910 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:27,186 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:27,205 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:32,206 - INFO - 📸 Capturing frame 5
+2025-09-04 02:35:32,207 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:32,515 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:32,545 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:37,546 - INFO - 📸 Capturing frame 6
+2025-09-04 02:35:37,547 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:38,019 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:38,054 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:43,055 - INFO - 📸 Capturing frame 7
+2025-09-04 02:35:43,056 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:43,543 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:43,559 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:48,559 - INFO - 📸 Capturing frame 8
+2025-09-04 02:35:48,561 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:48,710 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:48,728 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:53,729 - INFO - 📸 Capturing frame 9
+2025-09-04 02:35:53,729 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:53,840 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:53,901 - WARNING - ⚠️ API error: 500
+2025-09-04 02:35:58,904 - INFO - 📸 Capturing frame 10
+2025-09-04 02:35:58,905 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:59,123 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:35:59,142 - WARNING - ⚠️ API error: 500
+2025-09-04 02:36:04,143 - INFO - 📸 Capturing frame 11
+2025-09-04 02:36:04,143 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:36:04,253 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:36:04,280 - WARNING - ⚠️ API error: 500
+2025-09-04 02:36:09,281 - INFO - 📸 Capturing frame 12
+2025-09-04 02:36:09,281 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:36:09,587 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:36:09,612 - WARNING - ⚠️ API error: 500
+2025-09-04 02:45:44,801 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 02:45:44,801 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:45:44,801 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 02:45:44,802 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 02:45:44,802 - INFO - 🧪 Running in test mode...
+2025-09-04 02:45:44,802 - INFO - 🧪 Testing camera connection...
+2025-09-04 02:45:44,802 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:45:45,119 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:45:45,119 - INFO - ✅ Camera test successful! Test image saved as: camera_test_20250904_024545.jpg
+2025-09-04 02:45:45,120 - INFO - 📊 Image size: 59770 bytes
+2025-09-04 02:45:45,120 - INFO - 🎉 Camera test completed successfully!
+2025-09-04 02:46:29,177 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 02:46:29,178 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:29,178 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 02:46:29,178 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 02:46:29,178 - INFO - 🚀 Starting automated attendance monitoring...
+2025-09-04 02:46:29,178 - INFO - 📷 Camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:29,178 - INFO - 🔗 API URL: http://localhost:5000
+2025-09-04 02:46:29,178 - INFO - ⏱️ Detection interval: 5000ms
+2025-09-04 02:46:29,178 - INFO - 📸 Capturing frame 1
+2025-09-04 02:46:29,179 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:29,309 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:29,331 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:34,332 - INFO - 📸 Capturing frame 2
+2025-09-04 02:46:34,333 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:34,814 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:34,826 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:39,828 - INFO - 📸 Capturing frame 3
+2025-09-04 02:46:39,828 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:39,952 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:39,960 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:44,964 - INFO - 📸 Capturing frame 4
+2025-09-04 02:46:44,965 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:45,278 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:45,287 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:50,288 - INFO - 📸 Capturing frame 5
+2025-09-04 02:46:50,288 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:50,567 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:50,580 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:55,580 - INFO - 📸 Capturing frame 6
+2025-09-04 02:46:55,581 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:55,919 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 02:46:55,923 - WARNING - ⚠️ API error: 400
+2025-09-04 02:46:59,310 - INFO - ⏹️ Stopping monitoring...
+2025-09-04 02:46:59,311 - INFO - 🛑 Monitoring stopped
+2025-09-04 02:46:59,311 - INFO - 🧹 Cleaning up...
+2025-09-04 03:31:49,332 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 03:31:49,333 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:31:49,333 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 03:31:49,333 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 03:31:49,333 - INFO - 🧪 Running in test mode...
+2025-09-04 03:31:49,333 - INFO - 🧪 Testing camera connection...
+2025-09-04 03:31:49,333 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:31:49,530 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/snapshot.cgi
+2025-09-04 03:31:49,738 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/image.jpg
+2025-09-04 03:31:49,747 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/capture
+2025-09-04 03:31:49,773 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/photo.jpg
+2025-09-04 03:31:49,805 - WARNING - ⚠️ All camera URLs failed
+2025-09-04 03:31:49,805 - INFO - 🔄 Falling back to USB camera
+2025-09-04 03:31:50,425 - INFO - ✅ Image captured from USB camera
+2025-09-04 03:31:50,425 - INFO - ✅ Camera test successful! Test image saved as: camera_test_20250904_033150.jpg
+2025-09-04 03:31:50,425 - INFO - 📊 Image size: 30388 bytes
+2025-09-04 03:31:50,426 - INFO - 🎉 Camera test completed successfully!
+2025-09-04 03:36:15,471 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 03:36:15,471 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:15,471 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 03:36:15,471 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 03:36:15,472 - INFO - 🧪 Running in test mode...
+2025-09-04 03:36:15,472 - INFO - 🧪 Testing camera connection...
+2025-09-04 03:36:15,472 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:15,784 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:15,785 - INFO - ✅ Camera test successful! Test image saved as: camera_test_20250904_033615.jpg
+2025-09-04 03:36:15,785 - INFO - 📊 Image size: 74386 bytes
+2025-09-04 03:36:15,786 - INFO - 🎉 Camera test completed successfully!
+2025-09-04 03:36:34,122 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 03:36:34,122 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:34,123 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 03:36:34,123 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 03:36:34,124 - INFO - 🚀 Starting automated attendance monitoring...
+2025-09-04 03:36:34,124 - INFO - 📷 Camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:34,124 - INFO - 🔗 API URL: http://localhost:5000
+2025-09-04 03:36:34,124 - INFO - ⏱️ Detection interval: 5000ms
+2025-09-04 03:36:34,124 - INFO - 📸 Capturing frame 1
+2025-09-04 03:36:34,124 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:34,259 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:34,260 - INFO - 🔄 Sending image to API (size: 94046 bytes)
+2025-09-04 03:36:34,329 - INFO - 📡 API Response: 500
+2025-09-04 03:36:34,330 - WARNING - ⚠️ API error: 500
+2025-09-04 03:36:34,331 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:36:34,331 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:36:39,332 - INFO - 📸 Capturing frame 2
+2025-09-04 03:36:39,332 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:39,810 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:39,812 - INFO - 🔄 Sending image to API (size: 93960 bytes)
+2025-09-04 03:36:39,845 - INFO - 📡 API Response: 500
+2025-09-04 03:36:39,845 - WARNING - ⚠️ API error: 500
+2025-09-04 03:36:39,845 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:36:39,846 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:36:44,846 - INFO - 📸 Capturing frame 3
+2025-09-04 03:36:44,848 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:45,183 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:45,190 - INFO - 🔄 Sending image to API (size: 92690 bytes)
+2025-09-04 03:36:45,230 - INFO - 📡 API Response: 500
+2025-09-04 03:36:45,231 - WARNING - ⚠️ API error: 500
+2025-09-04 03:36:45,231 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:36:45,231 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:36:50,232 - INFO - 📸 Capturing frame 4
+2025-09-04 03:36:50,232 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:50,378 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:50,379 - INFO - 🔄 Sending image to API (size: 93006 bytes)
+2025-09-04 03:36:50,411 - INFO - 📡 API Response: 500
+2025-09-04 03:36:50,412 - WARNING - ⚠️ API error: 500
+2025-09-04 03:36:50,412 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:36:50,413 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:36:55,414 - INFO - 📸 Capturing frame 5
+2025-09-04 03:36:55,414 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:55,575 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:36:55,577 - INFO - 🔄 Sending image to API (size: 92702 bytes)
+2025-09-04 03:36:55,610 - INFO - 📡 API Response: 500
+2025-09-04 03:36:55,611 - WARNING - ⚠️ API error: 500
+2025-09-04 03:36:55,611 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:36:55,611 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:00,611 - INFO - 📸 Capturing frame 6
+2025-09-04 03:37:00,612 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:01,004 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:01,005 - INFO - 🔄 Sending image to API (size: 92615 bytes)
+2025-09-04 03:37:01,044 - INFO - 📡 API Response: 500
+2025-09-04 03:37:01,044 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:01,044 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:01,045 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:06,045 - INFO - 📸 Capturing frame 7
+2025-09-04 03:37:06,046 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:06,515 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:06,516 - INFO - 🔄 Sending image to API (size: 92845 bytes)
+2025-09-04 03:37:06,560 - INFO - 📡 API Response: 500
+2025-09-04 03:37:06,560 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:06,560 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:06,564 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:11,564 - INFO - 📸 Capturing frame 8
+2025-09-04 03:37:11,565 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:11,974 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:11,976 - INFO - 🔄 Sending image to API (size: 92445 bytes)
+2025-09-04 03:37:12,019 - INFO - 📡 API Response: 500
+2025-09-04 03:37:12,020 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:12,021 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:12,027 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:17,033 - INFO - 📸 Capturing frame 9
+2025-09-04 03:37:17,034 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:17,288 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:17,291 - INFO - 🔄 Sending image to API (size: 92456 bytes)
+2025-09-04 03:37:17,338 - INFO - 📡 API Response: 500
+2025-09-04 03:37:17,339 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:17,340 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:17,340 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:22,340 - INFO - 📸 Capturing frame 10
+2025-09-04 03:37:22,341 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:22,615 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:22,617 - INFO - 🔄 Sending image to API (size: 51795 bytes)
+2025-09-04 03:37:22,644 - INFO - 📡 API Response: 500
+2025-09-04 03:37:22,644 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:22,644 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:22,645 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:27,645 - INFO - 📸 Capturing frame 11
+2025-09-04 03:37:27,647 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:30,048 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:30,050 - INFO - 🔄 Sending image to API (size: 53001 bytes)
+2025-09-04 03:37:30,075 - INFO - 📡 API Response: 500
+2025-09-04 03:37:30,076 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:30,076 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:30,076 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:35,076 - INFO - 📸 Capturing frame 12
+2025-09-04 03:37:35,077 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:35,269 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:35,270 - INFO - 🔄 Sending image to API (size: 55797 bytes)
+2025-09-04 03:37:35,292 - INFO - 📡 API Response: 500
+2025-09-04 03:37:35,292 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:35,292 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:35,293 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:40,295 - INFO - 📸 Capturing frame 13
+2025-09-04 03:37:40,296 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:40,687 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:40,688 - INFO - 🔄 Sending image to API (size: 57787 bytes)
+2025-09-04 03:37:40,739 - INFO - 📡 API Response: 500
+2025-09-04 03:37:40,742 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:40,746 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:40,752 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:45,756 - INFO - 📸 Capturing frame 14
+2025-09-04 03:37:45,756 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:45,907 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:45,907 - INFO - 🔄 Sending image to API (size: 65273 bytes)
+2025-09-04 03:37:45,939 - INFO - 📡 API Response: 500
+2025-09-04 03:37:45,940 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:45,940 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:45,940 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:50,940 - INFO - 📸 Capturing frame 15
+2025-09-04 03:37:50,940 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:51,324 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:51,325 - INFO - 🔄 Sending image to API (size: 64089 bytes)
+2025-09-04 03:37:51,348 - INFO - 📡 API Response: 500
+2025-09-04 03:37:51,348 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:51,349 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:51,349 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:37:56,349 - INFO - 📸 Capturing frame 16
+2025-09-04 03:37:56,350 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:56,575 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:37:56,578 - INFO - 🔄 Sending image to API (size: 63848 bytes)
+2025-09-04 03:37:56,603 - INFO - 📡 API Response: 500
+2025-09-04 03:37:56,604 - WARNING - ⚠️ API error: 500
+2025-09-04 03:37:56,604 - WARNING - ⚠️ Error details: {'status': 'error', 'message': 'Failed to process attendance', 'error': ''}
+2025-09-04 03:37:56,605 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:38:01,609 - INFO - 📸 Capturing frame 17
+2025-09-04 03:38:01,609 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:38:01,809 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:38:01,812 - INFO - 🔄 Sending image to API (size: 52000 bytes)
+2025-09-04 03:38:31,845 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:38:31,846 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:38:36,847 - INFO - 📸 Capturing frame 18
+2025-09-04 03:38:36,848 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:38:41,189 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:38:41,190 - INFO - 🔄 Sending image to API (size: 59602 bytes)
+2025-09-04 03:46:29,640 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 03:46:29,641 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:29,642 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 03:46:29,642 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 03:46:29,642 - INFO - 🧪 Running in test mode...
+2025-09-04 03:46:29,642 - INFO - 🧪 Testing camera connection...
+2025-09-04 03:46:29,642 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:31,493 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:31,494 - INFO - ✅ Camera test successful! Test image saved as: camera_test_20250904_034631.jpg
+2025-09-04 03:46:31,495 - INFO - 📊 Image size: 60391 bytes
+2025-09-04 03:46:31,495 - INFO - 🎉 Camera test completed successfully!
+2025-09-04 03:46:45,168 - INFO - 🤖 Automated Attendance Camera Service Starting...
+2025-09-04 03:46:45,170 - INFO - 📷 Camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:45,171 - INFO - 🔗 API: http://localhost:5000
+2025-09-04 03:46:45,173 - INFO - ⏱️ Interval: 5000ms
+2025-09-04 03:46:45,175 - INFO - 🚀 Starting automated attendance monitoring...
+2025-09-04 03:46:45,178 - INFO - 📷 Camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:45,178 - INFO - 🔗 API URL: http://localhost:5000
+2025-09-04 03:46:45,180 - INFO - ⏱️ Detection interval: 5000ms
+2025-09-04 03:46:45,183 - INFO - 📸 Capturing frame 1
+2025-09-04 03:46:45,185 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:46,747 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:46:46,748 - INFO - 🔄 Sending image to API (size: 60434 bytes)
+2025-09-04 03:47:16,781 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:47:16,783 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:47:21,783 - INFO - 📸 Capturing frame 2
+2025-09-04 03:47:21,784 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:47:21,960 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:47:21,961 - INFO - 🔄 Sending image to API (size: 59890 bytes)
+2025-09-04 03:47:51,998 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:47:51,998 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:47:57,001 - INFO - 📸 Capturing frame 3
+2025-09-04 03:47:57,001 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:47:59,087 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:47:59,088 - INFO - 🔄 Sending image to API (size: 67387 bytes)
+2025-09-04 03:48:29,121 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:48:29,121 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:48:34,121 - INFO - 📸 Capturing frame 4
+2025-09-04 03:48:34,122 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:48:37,484 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:48:37,485 - INFO - 🔄 Sending image to API (size: 63835 bytes)
+2025-09-04 03:49:07,517 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:49:07,517 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:49:12,517 - INFO - 📸 Capturing frame 5
+2025-09-04 03:49:12,518 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:49:17,854 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:49:17,856 - INFO - 🔄 Sending image to API (size: 75101 bytes)
+2025-09-04 03:49:47,889 - ERROR - ❌ Error processing image: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)
+2025-09-04 03:49:47,889 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:49:52,889 - INFO - 📸 Capturing frame 6
+2025-09-04 03:49:52,891 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:49:56,084 - INFO - ✅ Image captured from IP camera: http://192.168.29.49:8080/shot.jpg
+2025-09-04 03:49:56,084 - INFO - 🔄 Sending image to API (size: 59390 bytes)
+2025-09-04 03:50:10,789 - ERROR - ❌ Error processing image: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-09-04 03:50:10,790 - WARNING - ⚠️ Frame processing failed
+2025-09-04 03:50:15,790 - INFO - 📸 Capturing frame 7
+2025-09-04 03:50:15,792 - INFO - 🔄 Trying camera URL: http://192.168.29.49:8080/shot.jpg
