@@ -138,8 +138,14 @@ def train_model():
         if len(set(ids)) < 2:
             return jsonify({'status': 'error', 'message': 'Need at least 2 different students to train the model'}), 400
         
-        # Train recognizer
-        recognizer = cv2.face.LBPHFaceRecognizer_create()
+        # Train recognizer with better parameters
+        recognizer = cv2.face.LBPHFaceRecognizer_create(
+            radius=1,           # Local Binary Pattern radius
+            neighbors=8,        # Number of neighbors
+            grid_x=8,           # Grid size X
+            grid_y=8,           # Grid size Y
+            threshold=50.0      # Recognition threshold
+        )
         recognizer.train(faces, np.array(ids))
         
         # Save trained model
@@ -193,11 +199,15 @@ def take_attendance():
         print(f"Debug: CSV columns: {df.columns.tolist()}")
         print(f"Debug: CSV data: {df.to_dict('records')}")
         
-        # Process image
+        # Process image exactly like training
         img_data = base64.b64decode(image_base64.split(',')[1] if ',' in image_base64 else image_base64)
         img = Image.open(io.BytesIO(img_data))
         img_gray = img.convert('L')
         img_array = np.array(img_gray, 'uint8')
+        
+        # Resize to match training images if needed
+        if img_array.shape != (480, 640):
+            img_array = cv2.resize(img_array, (640, 480))
         
         # Detect faces
         face_cascade = cv2.CascadeClassifier(HARCASCADE_PATH)
@@ -214,7 +224,7 @@ def take_attendance():
             
             print(f"Debug: Recognized face - Serial: {serial}, Confidence: {confidence}")
             
-            if confidence < 60:  # Lower confidence is better (more lenient threshold)
+            if confidence < 60:  # Lower confidence is better (balanced threshold)
                 # Get student details - try to find by serial number
                 student_row = df[df['SERIAL NO.'] == serial]
                 if not student_row.empty:

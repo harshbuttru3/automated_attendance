@@ -234,7 +234,7 @@ def main():
     # ========================================
     
     # Replace with your IP camera URL
-    CAMERA_URL = "http://192.168.29.49:8080/shot.jpg"  # ⚠️ UPDATE THIS!
+    CAMERA_URL = "http://192.168.29.177:8080/shot.jpg"  # ⚠️ UPDATE THIS!
     
     # Common camera URL formats:
     # Reolink: "http://CAMERA_IP/cgi-bin/snapshot.cgi"
